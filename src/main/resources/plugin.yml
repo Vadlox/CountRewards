@@ -1,0 +1,4 @@
+name: CountRewards
+version: '1.0'
+main: vadlox.dev.countRewards.CountRewards
+api-version: '1.21'
